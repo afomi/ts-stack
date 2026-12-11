@@ -57,7 +57,7 @@
   "dependencies": {
     "@bsv/overlay": "workspace:^",
     "@bsv/sdk": "workspace:^",
-    "mongodb": "^7.6.0"
+    "mongodb": "^7.9.0"
   },
   "repository": {
     "type": "git",

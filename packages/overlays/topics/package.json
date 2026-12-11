@@ -41,7 +41,7 @@
   "dependencies": {
     "@bsv/overlay": "workspace:^",
     "@bsv/templates": "workspace:^",
-    "mongodb": "^7.6.0"
+    "mongodb": "^7.9.0"
   },
   "devDependencies": {
     "@bsv/sdk": "workspace:^",

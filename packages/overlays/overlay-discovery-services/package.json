@@ -95,7 +95,7 @@
   "dependencies": {
     "@bsv/overlay": "workspace:^",
     "@bsv/wallet-toolbox-client": "workspace:^",
-    "mongodb": "^7.6.0"
+    "mongodb": "^7.9.0"
   },
   "peerDependencies": {
     "@bsv/sdk": "^2.4.0 || ^3.0.0 || ^4.0.1"
